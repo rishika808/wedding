@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.css">
+   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+</head>
+<body>
+    <header>
+        <a href="/" class="logo">Wedding</a>
+        <a href="#" class="menu" onclick="toggleMenu();"><ion-icon class="open" name="menu-outline"></ion-icon></a>
+        <ion-icon class="close" name="close-outline"></ion-icon>
+        <ul class="nav">
+            <li><a class="nav-btn active" href="/" onclick="resetHeader();"><ion-icon name="home-outline"></ion-icon></a></li>
+             <li><a class="nav-btn" href="#" data-target="about">about</a></li>
+              <li><a class="nav-btn" href="#" data-target="services">services</a></li>
+               <li><a class="nav-btn" href="#" data-target="portfolio">portfolio</a></li>
+                <li><a class="nav-btn" href="#" data-target="contact">contact</a></li>
+        </ul>
+        <div class="search">
+            <input type="text" placeholder="search">
+            <ion-icon name="search-outline"></ion-icon>
+        </div>
+    </header>
+    <ul class="nav-mobile">
+    <li><a class="nav-btn active" href="/" onclick="resetHeader();"><ion-icon name="home-outline"></ion-icon></a></li>
+             <li><a class="nav-btn" href="#" data-target="about">about</a></li>
+              <li><a class="nav-btn" href="#" data-target="services">services</a></li>
+               <li><a class="nav-btn" href="#" data-target="portfolio">portfolio</a></li>
+                <li><a class="nav-btn" href="#" data-target="contact">contact</a></li>
+                </ul>
+    <div class="banner container-fluid">
+        <div class="bg-slide slide-1 active">
+            <div class="content">
+                <h1>Wedding</h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur assumenda animi neque dolore! Inventore eius minima aut qui veritatis expedita, dolores incidunt reprehenderit tempora magni tenetur consequuntur vero impedit! Accusantium consequuntur perferendis minus quisquam quo corporis libero recusandae ut quis accusamus reprehenderit atque nesciunt, sunt fugit consequatur sint aliquam porro.</p>
+            </div>
+          <div class="circle bg">
+            <img src="images/wedding-1.jpg" alt="">
+            <div class="circle large">
+            <img src="images/wedding-1.jpg" alt="">
+            <div class="circle small">
+             <img src="images/wedding-1.jpg" alt="">
+            </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="bg-slide slide-2">
+            <div class="content">
+                <h1>Ceremony</h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur assumenda animi neque dolore! Inventore eius minima aut qui veritatis expedita, dolores incidunt reprehenderit tempora magni tenetur consequuntur vero impedit! Accusantium consequuntur perferendis minus quisquam quo corporis libero recusandae ut quis accusamus reprehenderit atque nesciunt, sunt fugit consequatur sint aliquam porro.</p>
+            </div>
+          <div class="circle bg">
+            <img src="images/wedding-2.jpg" alt="">
+            <div class="circle large">
+            <img src="images/wedding-2.jpg" alt="">
+            <div class="circle small">
+             <img src="images/wedding-2.jpg" alt="">
+            </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="bg-slide slide-3">
+            <div class="content">
+                <h1>Honeymoon</h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur assumenda animi neque dolore! Inventore eius minima aut qui veritatis expedita, dolores incidunt reprehenderit tempora magni tenetur consequuntur vero impedit! Accusantium consequuntur perferendis minus quisquam quo corporis libero recusandae ut quis accusamus reprehenderit atque nesciunt, sunt fugit consequatur sint aliquam porro.</p>
+            </div>
+          <div class="circle bg">
+            <img src="images/wedding-3.jpg" alt="">
+            <div class="circle large">
+            <img src="images/wedding-3.jpg" alt="">
+            <div class="circle small">
+             <img src="images/wedding-3.jpg" alt="">
+            </div>
+            </div>
+
+          </div>
+        </div>
+        <ul class="slide-loader">
+           <li><a class="slide-btn active" data-target="slide-1">1</a></li>
+<li><a class="slide-btn" data-target="slide-2">2</a></li>
+<li><a class="slide-btn" data-target="slide-3">3</a></li>
+
+     
+        
+        </ul>
+        <div class="share">
+            <p>share</p>
+            <a href="#"><ion-icon name="share-social-outline"></ion-icon></a>
+        </div>
+        <div class="lead">
+            <svg viewBox="0 0 100 100" width="100" height="100">
+                <defs>
+                    <path id="circle"
+                    d="
+                    M 50, 50
+                    m -37, 0
+                    a 37,37 0 1,1 74,0
+                    a 37,37 0 1,1 -74,0" />
+                </defs>
+                <text font-size="17">
+                    <textpath xlink:href="#circle">
+                        Will you marry me Baby...Yes I do
+                    </textpath>
+                </text>
+            </svg>
+            <a href="#" class="move-down">
+                <ion-icon name="chevron-down-outline"></ion-icon>
+            </a>
+        </div>
+    </div>
+    <main>
+   <section id="about" class="about">
+   <div class="container">
+    <div class="row">
+        <h1>About Us</h1>
+    </div>
+    <div class="row">
+        <div class="col-lg-6">
+            <div class="img-box">
+                <img src="images/about-1.jpg" alt="" class="img-fluid">
+                <img src="images/about-2.jpg" alt="" class="corner-img">
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <img src="images/bg-tree.png" alt="" class="section-bg-img">
+            <h4>Lorem ipsum dolor sit amet.</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci, modi. Quisquam minima exercitationem culpa! Ipsa, nemo voluptatum! Dicta itaque excepturi harum cumque earum totam at amet incidunt provident dolorum quos pariatur, distinctio reprehenderit temporibus iure porro sint aut! Neque excepturi, quae porro assumenda sit laudantium maxime! Non expedita earum repudiandae.</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vitae debitis sapiente facilis sed optio mollitia necessitatibus cupiditate molestiae repudiandae voluptatem eum fuga sunt officiis tempora, nisi omnis commodi numquam labore possimus voluptates vero. Doloremque natus, obcaecati commodi tempora ullam quam enim earum at rerum quo, libero recusandae officiis nihil itaque.</p>
+            <a href="#" class="section-btn">Discover more</a>
+        </div>
+    </div>
+   </div>
+   </section>
+   <section id="services" class="services">
+    <div class="container">
+        <div class="row">
+            <h1>Our services</h1>
+        </div>
+        <div class="row">
+            <div class="row d-flex justify-content-center align-items-center">
+            <div class="col-lg-4">
+                <div class="card">
+                    <div class="img-box">
+                        <img src="images/services-1.jpg" alt="">
+                    </div>
+                    <div class="details">
+                        <h4>Wedding plan</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta tempora rerum aperiam provident placeat, deleniti quae neque corporis eos pariatur quis eligendi, nihil ut distinctio, at consequuntur ullam voluptas soluta?</p>
+                        <a href="#" class="section-btn">Discover more</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4">
+                <div class="card">
+                    <div class="img-box">
+                        <img src="images/services-2.jpg" alt="">
+                    </div>
+                    <div class="details">
+                        <h4>Ceremony</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta tempora rerum aperiam provident placeat, deleniti quae neque corporis eos pariatur quis eligendi, nihil ut distinctio, at consequuntur ullam voluptas soluta?</p>
+                        <a href="#" class="section-btn">Discover more</a>
+                    </div>
+                </div>
+            </div>
+             <div class="col-lg-4">
+                <div class="card">
+                    <div class="img-box">
+                        <img src="images/services-3.jpg" alt="">
+                    </div>
+                    <div class="details">
+                        <h4>Honeymoon</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta tempora rerum aperiam provident placeat, deleniti quae neque corporis eos pariatur quis eligendi, nihil ut distinctio, at consequuntur ullam voluptas soluta?</p>
+                        <a href="#" class="section-btn">Discover more</a>
+                    </div>
+                </div>
+            </div>
+            </div>
+            </div>
+        </div>
+    </div>
+   </section>
+   <section id="portfolio" class="portfolio">
+    <div class="container">
+        <div class="row">
+            <h1>Our Portfolio</h1>
+        </div>
+        <ul id="portfolio-filter" class="d-flex justify-content-center">
+            <li data-filter="*" class="filter-active">All</li>
+             <li data-filter=".filter-wedding">Wedding</li>
+              <li data-filter=".filter-ceremony">Ceremony</li>
+               <li data-filter=".filter-Honeymoon">Honeymoon</li>
+        </ul>
+        <div class="row portfolio-container">
+   <div class="col-lg-4 col-md-6 portfolio-item filter-wedding">
+      <div class="portfolio-img">
+         <img class="img-fluid" src="images/portfolio-1.jpg" alt="">
+      </div>
+      <div class="portfolio-info">
+         <h4>Wedding planning 1</h4>
+         <p>Wedding planning 1</p>
+         <a href="images/portfolio-1.jpg" data-gallery="portfolio" class="portfolio-lightbox preview-link" title="Wedding Planning 1">
+            <ion-icon name="add-outline"></ion-icon>
+         </a>
+         <a href="#" class="details-link" title="More Details">
+            <ion-icon name="link-outline"></ion-icon>
+         </a>
+      </div>
+   </div>
+   <div class="col-lg-4 col-md-6 portfolio-item filter-Honeymoon">
+      <div class="portfolio-img">
+         <img class="img-fluid" src="images/portfolio-2.jpg" alt="">
+      </div>
+      <div class="portfolio-info">
+         <h4>Honeymoon 3</h4>
+         <p>Honeymoon</p>
+         <a href="images/portfolio-2.jpg" data-gallery="portfolio" class="portfolio-lightbox preview-link" title="Wedding Planning 1">
+            <ion-icon name="add-outline"></ion-icon>
+         </a>
+         <a href="#" class="details-link" title="More Details">
+            <ion-icon name="link-outline"></ion-icon>
+         </a>
+      </div>
+   </div>
+   <div class="col-lg-4 col-md-6 portfolio-item filter-wedding">
+      <div class="portfolio-img">
+         <img class="img-fluid" src="images/portfolio-3.jpg" alt="">
+      </div>
+      <div class="portfolio-info">
+         <h4>Wedding planning 1</h4>
+         <p>Wedding planning 1</p>
+         <a href="images/portfolio-3.jpg" data-gallery="portfolio" class="portfolio-lightbox preview-link" title="Wedding Planning 1">
+            <ion-icon name="add-outline"></ion-icon>
+         </a>
+         <a href="#" class="details-link" title="More Details">
+            <ion-icon name="link-outline"></ion-icon>
+         </a>
+      </div>
+   </div>
+   <div class="col-lg-4 col-md-6 portfolio-item filter-ceremony">
+      <div class="portfolio-img">
+         <img class="img-fluid" src="images/portfolio-4.jpg" alt="">
+      </div>
+      <div class="portfolio-info">
+         <h4>Ceremony 1</h4>
+         <p>ceremony</p>
+         <a href="images/portfolio-4.jpg" data-gallery="portfolio" class="portfolio-lightbox preview-link" title="Wedding Planning 1">
+            <ion-icon name="add-outline"></ion-icon>
+         </a>
+         <a href="#" class="details-link" title="More Details">
+            <ion-icon name="link-outline"></ion-icon>
+         </a>
+      </div>
+   </div>
+   <div class="col-lg-4 col-md-6 portfolio-item filter-Honeymoon">
+      <div class="portfolio-img">
+         <img class="img-fluid" src="images/portfolio-5.jpg" alt="">
+      </div>
+      <div class="portfolio-info">
+         <h4>Honeymoon 3</h4>
+         <p>Honeymoon</p>
+         <a href="images/portfolio-5.jpg" data-gallery="portfolio" class="portfolio-lightbox preview-link" title="Wedding Planning 1">
+            <ion-icon name="add-outline"></ion-icon>
+         </a>
+         <a href="#" class="details-link" title="More Details">
+            <ion-icon name="link-outline"></ion-icon>
+         </a>
+      </div>
+   </div>
+   <div class="col-lg-4 col-md-6 portfolio-item filter-wedding">
+      <div class="portfolio-img">
+         <img class="img-fluid" src="images/portfolio-6.jpg" alt="">
+      </div>
+      <div class="portfolio-info">
+         <h4>Wedding planning 1</h4>
+         <p>Wedding planning 1</p>
+         <a href="images/portfolio-6.jpg" data-gallery="portfolio" class="portfolio-lightbox preview-link" title="Wedding Planning 1">
+            <ion-icon name="add-outline"></ion-icon>
+         </a>
+         <a href="#" class="details-link" title="More Details">
+            <ion-icon name="link-outline"></ion-icon>
+         </a>
+      </div>
+   </div>
+   <div class="col-lg-4 col-md-6 portfolio-item filter-ceremony">
+      <div class="portfolio-img">
+         <img class="img-fluid" src="images/portfolio-7.jpg" alt="">
+      </div>
+      <div class="portfolio-info">
+         <h4>Ceremony 1</h4>
+         <p>Ceremony</p>
+         <a href="images/portfolio-7.jpg" data-gallery="portfolio" class="portfolio-lightbox preview-link" title="Wedding Planning 1">
+            <ion-icon name="add-outline"></ion-icon>
+         </a>
+         <a href="#" class="details-link" title="More Details">
+            <ion-icon name="link-outline"></ion-icon>
+         </a>
+      </div>
+   </div>
+   <div class="col-lg-4 col-md-6 portfolio-item filter-ceremony">
+      <div class="portfolio-img">
+         <img class="img-fluid" src="images/portfolio-8.jpg" alt="">
+      </div>
+      <div class="portfolio-info">
+         <h4>Ceremony 1</h4>
+         <p>Ceremony</p>
+         <a href="images/portfolio-8.jpg" data-gallery="portfolio" class="portfolio-lightbox preview-link" title="Wedding Planning 1">
+            <ion-icon name="add-outline"></ion-icon>
+         </a>
+         <a href="#" class="details-link" title="More Details">
+            <ion-icon name="link-outline"></ion-icon>
+         </a>
+      </div>
+   </div>
+   <div class="col-lg-4 col-md-6 portfolio-item filter-Honeymoon">
+      <div class="portfolio-img">
+         <img class="img-fluid" src="images/portfolio-9.jpg" alt="">
+      </div>
+      <div class="portfolio-info">
+         <h4>Honeymoon 3</h4>
+         <p>Honeymoon</p>
+         <a href="images/portfolio-9.jpg" data-gallery="portfolio" class="portfolio-lightbox preview-link" title="Wedding Planning 1">
+            <ion-icon name="add-outline"></ion-icon>
+         </a>
+         <a href="#" class="details-link" title="More Details">
+            <ion-icon name="link-outline"></ion-icon>
+         </a>
+      </div>
+   </div>
+</div> 
+   </section>
+   <section id="contact" class="contact">
+      <div class="container">
+         <div class="row">
+            <h1>Contact us</h1>
+         </div>
+         <div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d227822.60371517495!2d80.77770104096673!3d26.848596484160048!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd991f32b16b%3A0x93ccba8909978be7!2sLucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1748580126465!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+         </div>
+         <div class="row mt 5">
+            <div class="col-lg-4">
+               <div class="info">
+                  <div class="address">
+                     <ion-icon name="location-outline"></ion-icon>
+                     <h4>Location:</h4>
+                     <p>Street name, city name, state, 123456</p>
+                  </div>
+                  <div class="email">
+                     <ion-icon name="mail-outline"></ion-icon>
+                     <h4>Email:</h4>
+                     <p>info@example.com</p>
+                  </div>
+                  <div class="phone">
+                     <ion-icon name="call-outline"></ion-icon>
+                     <h4>Call:</h4>
+                     <p>98568765</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-8 mt-5 mt-lg-0">
+               <form>
+                  <div class="row">
+                     <div class="col-md-6 form-group">
+                        <input type="text" class="form-control"  placeholder="Your name" required>
+                     </div>
+                     <div class="col-md-6 form-group mt-3 mt-md-0">
+                        <input type="email" class="form-control"  placeholder="Your email" required>
+                     </div>
+                  </div>
+                  <div class="form-group mt-3">
+                  <input type="text" class="form-control" placeholder="subject" required>
+                  </div>
+                    <div class="form-group mt-3">
+                     <textarea class="form-control" name="message" id="message" rows="5" placeholder="message"></textarea>
+                    </div>
+                    <div class="text-center">
+                     <button type="submit">Send message</button>
+                    </div>
+               </form>
+
+            </div>
+         </div>
+      </div>
+   </section>
+</main>
+    <script src="isotope.js"></script>
+    <script src="index.js"></script>
+    <script src="glightbox.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+</body>
+</html>
